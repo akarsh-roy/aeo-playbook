@@ -1,0 +1,145 @@
+{
+  "site": "tally.so",
+  "checked_at": "2026-12-11 12:11 UTC",
+  "tool": "ai_readiness_check.py 0.1",
+  "homepage": {
+    "status": 200,
+    "url": "https://tally.so/",
+    "title": "Tally - Create Beautiful Forms for Free | Unlimited Forms & Submissions",
+    "meta_description_chars": 160,
+    "canonical": "https://tally.so/",
+    "h1": [
+      "The simplest way to create forms"
+    ],
+    "jsonld_types": [
+      "Organization",
+      "ContactPoint",
+      "WebSite",
+      "SoftwareApplication",
+      "RegisterAction",
+      "EntryPoint",
+      "Offer",
+      "ImageObject"
+    ],
+    "jsonld_invalid_blocks": 0,
+    "words_without_javascript": 1671
+  },
+  "origin": "https://tally.so",
+  "robots": {
+    "status": 200,
+    "agents": [
+      {
+        "agent": "OAI-SearchBot",
+        "company": "OpenAI",
+        "purpose": "search",
+        "allowed": true
+      },
+      {
+        "agent": "ChatGPT-User",
+        "company": "OpenAI",
+        "purpose": "user",
+        "allowed": true
+      },
+      {
+        "agent": "GPTBot",
+        "company": "OpenAI",
+        "purpose": "training",
+        "allowed": true
+      },
+      {
+        "agent": "Claude-SearchBot",
+        "company": "Anthropic",
+        "purpose": "search",
+        "allowed": true
+      },
+      {
+        "agent": "Claude-User",
+        "company": "Anthropic",
+        "purpose": "user",
+        "allowed": true
+      },
+      {
+        "agent": "ClaudeBot",
+        "company": "Anthropic",
+        "purpose": "training",
+        "allowed": true
+      },
+      {
+        "agent": "PerplexityBot",
+        "company": "Perplexity",
+        "purpose": "search",
+        "allowed": true
+      },
+      {
+        "agent": "Perplexity-User",
+        "company": "Perplexity",
+        "purpose": "user",
+        "allowed": true
+      },
+      {
+        "agent": "Googlebot",
+        "company": "Google",
+        "purpose": "search",
+        "allowed": true
+      },
+      {
+        "agent": "Google-Extended",
+        "company": "Google",
+        "purpose": "training",
+        "allowed": true
+      },
+      {
+        "agent": "Bingbot",
+        "company": "Microsoft",
+        "purpose": "search",
+        "allowed": true
+      },
+      {
+        "agent": "Applebot-Extended",
+        "company": "Apple",
+        "purpose": "training",
+        "allowed": true
+      },
+      {
+        "agent": "CCBot",
+        "company": "Common Crawl",
+        "purpose": "training",
+        "allowed": true
+      },
+      {
+        "agent": "Meta-ExternalAgent",
+        "company": "Meta",
+        "purpose": "training",
+        "allowed": true
+      }
+    ],
+    "sitemaps": [
+      "https://tally.so/sitemap.xml"
+    ],
+    "content_signals": []
+  },
+  "llms": {
+    "/llms.txt": {
+      "status": 200,
+      "found": true,
+      "title": "Tally \u2013 The simplest way to build forms, for free",
+      "sections": [
+        "Basic Information",
+        "Documentation",
+        "Integrations",
+        "Optional"
+      ],
+      "links": 27
+    },
+    "/llms-full.txt": {
+      "status": 404,
+      "found": false
+    }
+  },
+  "facts_page": {
+    "found": true,
+    "url": "https://tally.so/ai-info",
+    "status": 200,
+    "linked_from_homepage": true
+  }
+}

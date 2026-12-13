@@ -1,0 +1,13 @@
+date,engine,question_id,question,try,brands,cited_domains
+2026-12-11,ChatGPT,s1,best invoicing app for freelancers,1,Brand A; Brand B; Brand C,reddit.com; g2.com
+2026-12-11,ChatGPT,s1,best invoicing app for freelancers,2,Brand A; Brand C; Brand B,g2.com; brand-a.example
+2026-12-11,Perplexity,s1,best invoicing app for freelancers,1,Brand B; Brand A; Brand D,reddit.com; brand-b.example
+2026-12-11,Perplexity,s1,best invoicing app for freelancers,2,Brand B; Brand A,reddit.com; g2.com
+2026-12-11,ChatGPT,s2,free alternative to Brand B,1,Brand A; Brand C; Brand D; Brand E,brand-a.example
+2026-12-11,ChatGPT,s2,free alternative to Brand B,2,Brand C; Brand A; Brand E,reddit.com
+2026-12-11,Perplexity,s2,free alternative to Brand B,1,Brand C; Brand D,capterra.com; reddit.com
+2026-12-11,Perplexity,s2,free alternative to Brand B,2,Brand C; Brand A; Brand D,capterra.com
+2026-12-11,ChatGPT,s3,invoicing app that works inside ChatGPT,1,Brand D,brand-d.example
+2026-12-11,ChatGPT,s3,invoicing app that works inside ChatGPT,2,Brand D; Brand B,brand-d.example
+2026-12-11,Perplexity,s3,invoicing app that works inside ChatGPT,1,,openai.com
+2026-12-11,Perplexity,s3,invoicing app that works inside ChatGPT,2,Brand D,brand-d.example; reddit.com
