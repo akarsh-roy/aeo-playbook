@@ -62,6 +62,8 @@ python3 tools/share_of_voice.py tools/examples/synthetic-runs.csv --brand "Brand
 
 The [Tally panel](tools/panels/tally-panel.csv) has 10 questions × 5 assistants × 3 tries, ready to fill in. The [example file](tools/examples/synthetic-runs.csv) uses made-up brands, only to show the output.
 
+**[AI Visibility Tracker](https://github.com/akarsh-roy/ai-visibility-tracker): the same idea in a Google Sheet.** It asks the questions for you on up to five AI engines, then records which brands each answer names and which sites it cites. It needs your own API keys.
+
 ## Data
 
 - [`data/tally-ai-readiness-2026-12-11.json`](data/tally-ai-readiness-2026-12-11.json): the full check of tally.so, run on 11 December 2026.
