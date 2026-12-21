@@ -72,7 +72,7 @@ The [Tally panel](tools/panels/tally-panel.csv) has 10 questions × 5 assistants
 
 I'm a marketing engineer working on AEO. I research how AI assistants pick what to recommend, measure it with prompt panels, and build the pages and tools that change it. I build with Python and Claude Code.
 
-Before AEO, I spent three years in paid search and social at Omnicom (IPG) and Dentsu, on brands including Mattel, Myntra and Intel. I have a B.E. in Computer Science.
+Before AEO, I spent three years in paid search and social at Omnicom (IPG) and Dentsu, on brands including Myntra and Intel. I have a B.E. in Computer Science.
 
 ## Notes
 

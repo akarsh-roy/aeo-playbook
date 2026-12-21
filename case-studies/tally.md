@@ -148,7 +148,7 @@ python3 tools/share_of_voice.py tools/panels/tally-panel.csv --brand Tally
 
 The script reports each brand's share of answers and how often it comes first. It also shows Tally's count on each assistant, the leader for each question, and which questions have few rivals (the winnable ones). Answers vary from run to run, so treat one run as a sample, not a verdict.
 
-**My results:** *pending. I'm running this panel in December 2026 and will publish the results here.*
+**My results so far:** on 14 December 2026 I ran the 10 questions 5 times each on OpenAI's model with web search (GPT-6.1 Terra, through the API). Tally was named in 45 of 50 answers, and first in 41. Its own site was cited in 43. The questions favour Tally's strengths, and answers in the ChatGPT app can differ. [Method and numbers](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/research/README.md#which-form-builder-does-openais-model-name). The other assistants are still to do.
 
 ## 7. Limits of this case study
 
