@@ -28,7 +28,7 @@ Tally is a bootstrapped form builder with about ten people. It roughly doubled, 
 
 ## Tools
 
-Python 3, standard library only. Nothing to install.
+Python 3, standard library only. Nothing to install. Tests: `python3 -m unittest discover -s tools/tests`.
 
 **[`ai_readiness_check.py`](tools/ai_readiness_check.py): can AI crawlers read a site?** It checks:
 

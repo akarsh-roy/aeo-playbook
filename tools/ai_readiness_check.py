@@ -35,7 +35,7 @@ import urllib.request
 import urllib.robotparser
 from html.parser import HTMLParser
 
-VERSION = "0.1"
+VERSION = "0.2"
 UA = f"Mozilla/5.0 (compatible; ai-readiness-check/{VERSION})"
 
 # (robots.txt token, company, what the crawler is for)
@@ -221,7 +221,14 @@ def check_llms(origin):
     return out
 
 
-def check_facts_page(origin, links):
+def page_title(text):
+    """The <title> of an HTML page, whitespace collapsed ("" if none)."""
+    reader = PageReader()
+    reader.feed(text or "")
+    return " ".join(reader.title.split())
+
+
+def check_facts_page(origin, links, home_title=""):
     for href, text in links:
         h, t = (href or "").lower(), text.lower()
         if "ai-info" in h or "llm-info" in h or t in ("ai info", "ai information", "info for ai"):
@@ -232,8 +239,13 @@ def check_facts_page(origin, links):
     r = fetch(origin + "/ai-info", limit=500_000)
     landed = urllib.parse.urlsplit(r.get("url") or "").path.rstrip("/")
     found = r["status"] == 200 and landed.endswith("/ai-info")
-    return {"found": found, "url": origin + "/ai-info", "status": r["status"],
-            "linked_from_homepage": False}
+    out = {"found": found, "url": origin + "/ai-info", "status": r["status"],
+           "linked_from_homepage": False}
+    # Many sites answer every path with the homepage (catch-all routing), so a
+    # 200 at /ai-info proves nothing. Count it only if its title differs.
+    if found and home_title and looks_like_html(r) and page_title(r["text"]) == home_title:
+        out.update(found=False, catch_all=True)
+    return out
 
 
 def check(site):
@@ -265,7 +277,8 @@ def check(site):
         })
     result["robots"] = check_robots(origin)
     result["llms"] = check_llms(origin)
-    result["facts_page"] = check_facts_page(origin, page.links)
+    result["facts_page"] = check_facts_page(origin, page.links,
+                                           result["homepage"].get("title", ""))
     return result
 
 
@@ -303,6 +316,8 @@ def render(res):
 
     fp = res["facts_page"]
     where = "linked from the homepage" if fp["linked_from_homepage"] else "not linked from the homepage"
+    if fp.get("catch_all"):
+        where += "; the address just shows the homepage"
     lines.append(f"3. AI facts page     {mark(fp['found'])}: {fp['url']} ({where}, HTTP {fp['status']})")
 
     if "title" in home:
